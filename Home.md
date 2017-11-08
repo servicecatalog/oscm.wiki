@@ -1,1 +1,1 @@
-# Welcome to the oscm wiki!
+Welcome to the OSCM wiki!
