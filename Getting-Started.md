@@ -7,7 +7,7 @@ The complete OSCM documentation can be found [here](https://github.com/serviceca
 
 The OSCM platform is configured using the administration portal which can be accessed using an URL in the following format:
 
-`http:\\<host>:<port>\oscm-portal`
+`https:\\<host>:<port>\oscm-portal`
 
 Login to the portal using the operator credentials that you setup by the installation  
 (default: `administrator`, `admin123`)
@@ -76,7 +76,7 @@ A sample service definition for this service can be found [here](https://github.
 ## Importing Technical Service Definitions
 
 The service definitions are to be prepared as XML files which are then imported into the system. They depend on the provisioning system they represent in OSCM. For testing, you can adapt and use one of the XML files mentioned above.  
-The XML schema for service definitions can be found [here](https://github.com/servicecatalog/development/blob/master/oscm-serviceprovisioning/javares/TechnicalServices.xsd). More details on how to write service definitions can be found in the [Technology Provider Guide](https://github.com/servicecatalog/documentation/blob/master/Development/oscm-doc-user/resources/manuals/integration/en/TechProv.pdf).
+The XML schema for service definitions can be found [here](https://github.com/servicecatalog/oscm/blob/master/oscm-serviceprovisioning/javares/TechnicalServices.xsd). More details on how to write service definitions can be found in the [Technology Provider Guide](https://github.com/servicecatalog/documentation/blob/master/Development/oscm-doc-user/resources/manuals/integration/en/TechProv.pdf).
 
 
 Go to the `Import service definition` menu option in the `Technical service` menu.
