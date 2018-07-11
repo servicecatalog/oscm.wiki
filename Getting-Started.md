@@ -1,4 +1,4 @@
-After having successfully deployed OSCM, an empty database has been created, as well as a platform operator organization with one user having administrative rights. There are no marketplaces or other organizations and users.
+After having successfully deployed OSCM, databases have been created containing the initial configuration settings as defined in the `var.env` file, as well as a platform operator organization with one user having administrative rights. There are no marketplaces or other organizations and users.
 
 In order to start working with OSCM, the database must contain some more basic data. 
 This guide describes a simple scenario for demo purposes using the existing organization and user.  
